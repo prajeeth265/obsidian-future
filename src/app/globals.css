@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian-bg: #050507;
+  --obsidian-surface: #0b0c10;
+  --obsidian-elevated: #11131a;
+  --obsidian-silver: #e6e9ef;
+  --obsidian-muted: #8a919e;
+  --obsidian-dim: #505663;
+  --obsidian-accent: #4b8bff;
+  --obsidian-accent-glow: rgba(75, 139, 255, 0.35);
+  --obsidian-hairline: rgba(255, 255, 255, 0.08);
+  --obsidian-hairline-strong: rgba(255, 255, 255, 0.16);
+}
+
+@theme inline {
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--obsidian-bg);
+  color: var(--obsidian-silver);
+  scroll-behavior: auto;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--obsidian-bg);
+  color: var(--obsidian-silver);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+/* Custom cursor enabled cleanly on fine-pointer desktop devices */
+@media (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button {
+    cursor: none;
+  }
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(75, 139, 255, 0.32);
+  color: #ffffff;
+}
+
+/* Subtle architectural grain overlay */
+.obsidian-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.028;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 0.55px, transparent 0.55px);
+  background-size: 3px 3px;
+}
+
+/* Minimal glass panel — used sparingly and intentionally */
+.obsidian-glass {
+  background: rgba(8, 9, 13, 0.58);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--obsidian-hairline);
+}
+
+/* Subtle horizontal architectural scan line */
+.hairline-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(75, 139, 255, 0.35) 35%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+}
+
+/* Refined outline typography */
+.text-stroke-silver {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(230, 233, 239, 0.28);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(75, 139, 255, 0.6);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-bounce,
+  .animate-spin {
+    animation: none !important;
+  }
+}
