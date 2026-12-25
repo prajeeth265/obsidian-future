@@ -326,7 +326,7 @@ export function ObsidianExperience() {
           {/* ==================== SCENE 02 — DECONSTRUCTION ==================== */}
           <section
             id="scene-02"
-            className="relative flex min-h-[125vh] items-center justify-end px-6 py-24 md:px-14"
+            className="relative flex min-h-[125vh] items-center justify-end px-6 py-24 md:px-14 lg:pr-28"
           >
             <div data-reveal className="max-w-lg text-left md:text-right">
               <div className="mb-5 flex items-center gap-3 font-mono text-[10px] tracking-[0.3em] text-[#6CA4FF] uppercase md:justify-end">
@@ -404,7 +404,7 @@ export function ObsidianExperience() {
           {/* ==================== SCENE 05 — FINAL FORM ==================== */}
           <section
             id="scene-05"
-            className="relative flex min-h-[115vh] items-center justify-between px-6 py-24 md:px-14"
+            className="relative flex min-h-[115vh] items-center justify-between px-6 py-24 md:px-14 lg:pr-28"
           >
             <div data-reveal className="ml-auto max-w-xl text-left md:text-right">
               <div className="mb-5 flex items-center gap-3 font-mono text-[10px] tracking-[0.3em] text-[#6CA4FF] uppercase md:justify-end">

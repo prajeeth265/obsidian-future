@@ -37,7 +37,7 @@ export function Navigation({
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5 md:px-10 md:py-6">
+      <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between bg-gradient-to-b from-[#050507]/90 via-[#050507]/50 to-transparent px-6 py-5 backdrop-blur-[2px] md:px-10 md:py-6">
         {/* Left Brand Mark */}
         <button
           onClick={() => handleSelect("hero")}

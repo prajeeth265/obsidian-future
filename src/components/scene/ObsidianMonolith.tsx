@@ -180,13 +180,13 @@ export function ObsidianMonolith() {
   // Shared materials with disposal
   const materials = useMemo(() => {
     const titanium = new THREE.MeshStandardMaterial({
-      color: new THREE.Color("#1c2029"),
-      metalness: 0.94,
-      roughness: 0.22,
+      color: new THREE.Color("#363e4d"),
+      metalness: 0.92,
+      roughness: 0.26,
       roughnessMap: textures?.metal.roughnessMap ?? null,
       bumpMap: textures?.metal.bumpMap ?? null,
-      bumpScale: 0.015,
-      envMapIntensity: 1.55,
+      bumpScale: 0.018,
+      envMapIntensity: 2.15,
     });
 
     const silverEdge = new THREE.MeshStandardMaterial({

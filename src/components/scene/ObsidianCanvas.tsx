@@ -178,12 +178,12 @@ function CameraAndLightingRig() {
 
   return (
     <>
-      <ambientLight intensity={0.22} color="#b8c6e0" />
+      <ambientLight intensity={0.34} color="#c4d2eb" />
       <directionalLight
         ref={keyLightRef}
         position={[6, 8, 6]}
-        intensity={1.8}
-        color="#f0f4ff"
+        intensity={2.2}
+        color="#f5f8ff"
         castShadow
         shadow-mapSize-width={1024}
         shadow-mapSize-height={1024}
@@ -211,37 +211,45 @@ function CameraAndLightingRig() {
       />
 
       {/* Procedural dark architectural studio reflections (no external HDR download) */}
-      <Environment resolution={256} frames={1} environmentIntensity={0.85}>
+      <Environment resolution={256} frames={1} environmentIntensity={1.2}>
         <Lightformer
           form="rect"
-          intensity={3.5}
-          position={[0, 8, 2]}
+          intensity={4.2}
+          position={[0, 8, 3]}
           rotation={[Math.PI / 2, 0, 0]}
-          scale={[18, 2.2, 1]}
-          color="#e8eef8"
+          scale={[20, 3.2, 1]}
+          color="#eef3fb"
         />
         <Lightformer
           form="rect"
-          intensity={2.6}
+          intensity={3.2}
           position={[-9, 2, 4]}
           rotation={[0, Math.PI / 2.4, 0]}
-          scale={[12, 1.4, 1]}
-          color="#7ab0ff"
+          scale={[14, 2.0, 1]}
+          color="#82b6ff"
         />
         <Lightformer
           form="rect"
-          intensity={2.2}
-          position={[9, -1, 3]}
+          intensity={2.8}
+          position={[9, -1, 4]}
           rotation={[0, -Math.PI / 2.4, 0]}
-          scale={[14, 1.2, 1]}
-          color="#cfd8e8"
+          scale={[14, 1.8, 1]}
+          color="#d8e0ee"
+        />
+        <Lightformer
+          form="rect"
+          intensity={1.6}
+          position={[0, 0, 10]}
+          rotation={[0, Math.PI, 0]}
+          scale={[12, 8, 1]}
+          color="#7f93b8"
         />
         <Lightformer
           form="ring"
-          intensity={1.8}
+          intensity={2.2}
           position={[0, 0, -10]}
           scale={12}
-          color="#3b82f6"
+          color="#4b8bff"
         />
       </Environment>
     </>
